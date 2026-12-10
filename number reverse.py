@@ -1,3 +1,4 @@
+#this is sample push from github
 num = int(input("Enter a number: "))
 rev = 0
 
