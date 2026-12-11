@@ -1,4 +1,3 @@
-
 import re
 
 def parse_sdwan_policy(output):
