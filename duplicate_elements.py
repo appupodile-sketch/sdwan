@@ -1,4 +1,8 @@
-def find_duplicates(list):
+
+
+
+
+"""def find_duplicates(list):
     seen = set()
     duplicates = set()
 
