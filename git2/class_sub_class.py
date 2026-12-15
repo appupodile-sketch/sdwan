@@ -1,4 +1,9 @@
-# Parent class
+
+
+
+
+
+"""# Parent class
 class Student:
     def __init__(self, name, age):
         self.name = name
@@ -20,4 +25,4 @@ class Details(Student):
 s1 = Details("Rahul", 20)
 
 # Call method
-s1.show()
+s1.show()"""
