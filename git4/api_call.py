@@ -1,4 +1,5 @@
 
+
 data = {
     "hostname": "Router1",
     "interfaces": [
