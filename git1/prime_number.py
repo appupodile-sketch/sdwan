@@ -10,5 +10,15 @@ def is_prime(num):
             else :
                 return True
 
-num = int(input("enter the number"))
-print(is_prime(num))
+#num = int(input("enter the number"))
+#print(is_prime(num))
+
+def find_primes(start, end):
+    primes = []
+    for num in range(start, end + 1):
+        if is_prime(num):
+            primes.append(num)
+    return primes
+
+prime_numbers = find_primes(1, 10)
+print(prime_numbers)
